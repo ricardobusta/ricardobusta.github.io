@@ -7,7 +7,7 @@
     <p class="rb-profile-links-label">{{ site.data.home.profile.social_prompt }}</p>
     <div class="rb-social-links">
     {% for link in site.data.home.profile.social_links %}
-    <a class="rb-social-link" href="{{ link.url }}">
+    <a class="rb-social-link" href="{{ link.url }}" aria-label="{{ link.label }}">
         {% if link.kind == "uikit" %}
         <span style="color:{{ link.color }}" uk-icon="icon: {{ link.icon }}; ratio: {{ link_icon_ratio }}"></span>
         {% elsif link.kind == "include" %}

@@ -19,21 +19,11 @@ layout: compress
     <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" type="text/css">
     <link href="/assets/css/style.css" rel="stylesheet">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-146839159-1"></script>
     <script src="/assets/uikit/js/uikit.min.js"></script>
     <script src="/assets/uikit/js/uikit-icons.min.js"></script>
     <script>
-        window.dataLayer = window.dataLayer || [];
         const themeStorageKey = 'themePreference';
         const darkModeMediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-
-        gtag('js', new Date());
-
-        gtag('config', 'UA-146839159-1');
 
         function getStoredThemePreference() {
             const storedTheme = localStorage.getItem(themeStorageKey);
@@ -71,9 +61,9 @@ layout: compress
                 }
             };
 
-            if (darkModeMediaQuery.addEventListener) {
+            if (typeof darkModeMediaQuery.addEventListener === 'function') {
                 darkModeMediaQuery.addEventListener('change', handleSystemThemeChange);
-            } else if (darkModeMediaQuery.addListener) {
+            } else if (typeof darkModeMediaQuery.addListener === 'function') {
                 darkModeMediaQuery.addListener(handleSystemThemeChange);
             }
         });

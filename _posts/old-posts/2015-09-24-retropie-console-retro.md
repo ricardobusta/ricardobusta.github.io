@@ -238,4 +238,4 @@ create part pri
 
 E pronto!
 
-É isso ai, pessoal! Acho que levei em consideração todos os problemas que tive durante a configuração da minha Raspberry e coloquei aqui. Caso tenha algum erro, ou alguma informação faltando, ou até mesmo mal formatada, me enviem um <a href="mailto:ricardo@busta.com.br" target="_blank">e-mail</a>!
+É isso ai, pessoal! Acho que levei em consideração todos os problemas que tive durante a configuração da minha Raspberry e coloquei aqui. Caso tenha algum erro, ou alguma informação faltando, ou até mesmo mal formatada, me enviem um <a href="mailto:ricardo@busta.com.br">e-mail</a>!

@@ -7,9 +7,9 @@
 
         <div class="uk-navbar-right">
             <div class="switch-container" style="display: flex; align-items: center; gap: 8px; padding-right: 15px;">
-                <span style="font-size: 14px;">Dark Mode</span>
+                <span id="dark-mode-label" style="font-size: 14px;">Dark Mode</span>
                 <label class="switch">
-                    <input id="nav-toggle" onclick="toggleDarkMode()" type="checkbox">
+                    <input id="nav-toggle" aria-labelledby="dark-mode-label" onclick="toggleDarkMode()" type="checkbox">
                     <span class="slider round"></span>
                 </label>
             </div>

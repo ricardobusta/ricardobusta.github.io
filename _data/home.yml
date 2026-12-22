@@ -7,7 +7,7 @@ nav_sections:
     label: Education
 
 profile:
-  avatar: "https://avatars2.githubusercontent.com/u/6434768?s=460"
+  avatar: "https://avatars.githubusercontent.com/u/6434768?v=4"
   name: "Ricardo Bustamante"
   nickname: "Busta"
   intro: "I am a Senior Software Engineer and Game Developer from Fortaleza CE, Brazil."
@@ -16,30 +16,37 @@ profile:
   social_links:
     - kind: uikit
       url: "https://github.com/ricardobusta"
+      label: "GitHub"
       icon: "github"
       color: "#666"
     - kind: include
       url: "https://busta.itch.io/"
+      label: "itch.io"
       include: "icon/itchio.html"
       width: "30px"
     - kind: uikit
       url: "https://www.linkedin.com/in/ricardo-bustamante-de-queiroz-31627b87"
+      label: "LinkedIn"
       icon: "linkedin"
       color: "#0077b7"
     - kind: uikit
       url: "https://twitter.com/ricardobusta"
+      label: "X"
       icon: "x"
       color: "#2f9fef"
     - kind: uikit
       url: "https://www.threads.net/@ricardobustadev"
+      label: "Threads"
       icon: "threads"
       color: "#888"
     - kind: uikit
       url: "https://www.youtube.com/channel/UCpJetW3gb5VhqJOkpbEZYuw"
+      label: "YouTube"
       icon: "youtube"
       color: "#f50000"
     - kind: include
       url: "mailto:ricardo@busta.dev"
+      label: "Email"
       include: "icon/gmail.html"
       width: "30px"
 
@@ -54,7 +61,7 @@ about:
     - emoji: "🔧"
       content: 'Previously worked at <span>Wooga</span><a href="https://www.wooga.com/">[↗️]</a> - Berlin 🇩🇪 for 5 years as full time employee.'
     - emoji: "🔨"
-      content: 'Also worked at <span>Tapps Games</span><a href="http://tappsgames.com/">[↗️]</a> - São Paulo, and <span>LSBD</span><a href="https://lsbd.ufc.br/">[↗️]</a> - Fortaleza.'
+      content: 'Also worked at <span>Tapps Games</span><a href="https://tappsgames.com/">[↗️]</a> - São Paulo, and <span>LSBD</span><a href="https://lsbd.ufc.br/">[↗️]</a> - Fortaleza.'
     - emoji: "💻"
       content: 'I use <span>Unity3D</span>, <span>C#</span> and <span>Git</span> daily.'
     - emoji: "⚙️"

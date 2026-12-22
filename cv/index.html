@@ -677,9 +677,9 @@
         }
     };
 
-    if (darkModeMediaQuery.addEventListener) {
+    if (typeof darkModeMediaQuery.addEventListener === 'function') {
         darkModeMediaQuery.addEventListener('change', handleSystemThemeChange);
-    } else if (darkModeMediaQuery.addListener) {
+    } else if (typeof darkModeMediaQuery.addListener === 'function') {
         darkModeMediaQuery.addListener(handleSystemThemeChange);
     }
 </script>
