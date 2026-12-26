@@ -1,19 +1,7 @@
-{% capture img-year-name %}{{include.data.date | date: "%Y" | append: "-" | append: include.data.slug}}{% endcapture %}
-
-{% assign img0-file = "/assets/projects/" | append: img-year-name | append: "-img0.webp" %}
-{% assign img0-path = "/assets/projects/default-img0.webp" %}
-{% assign img1-file = "/assets/projects/" | append: img-year-name | append: "-img1.webp" %}
-{% assign img1-path = "/assets/projects/default-img1.webp" %}
-
-{% for file in site.static_files %}
-{% if file.path == img0-file %}
-{% assign img0-path = img0-file %}
-{% endif %}
-
-{% if file.path == img1-file %}
-{% assign img1-path = img1-file %}
-{% endif %}
-{% endfor %}
+{% assign img0-path = include.data.image_primary | default: "/assets/projects/default-img0.webp" %}
+{% assign img1-path = include.data.image_secondary | default: "/assets/projects/default-img1.webp" %}
+{% assign project_date = include.data.date | date_to_long_string %}
+{% if include.data.date_display %}{% assign project_date = include.data.date_display %}{% endif %}
 
 <div class="uk-card rb-card-project uk-card-default">
     <div class="uk-height-medium rb-card-image uk-transition-toggle uk-cover-container uk-background-cover"
@@ -24,7 +12,7 @@
         <div class="rb-card-body rb-card-body-overlay rb-highlight">
             <div class="rb-project-copy">
                 <span class="rb-text-title">{{ include.data.title }}</span>
-                <p class="rb-text-height-small rb-project-meta">{{ include.data.event }} - {{ include.data.date | date_to_long_string }}</p>
+                <p class="rb-text-height-small rb-project-meta">{{ include.data.event }} - {{ project_date }}</p>
             </div>
             <div class="rb-project-actions">
         {% if include.data.play-url %}

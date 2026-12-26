@@ -1,7 +1,9 @@
 ---
 title: "Blow'n'Go"
 event: "Global Game Jam"
-date: "24-01-2025"
+date: "2025-01-24"
+image_primary: "/assets/projects/2025-blowngo-img0.webp"
+image_secondary: "/assets/projects/2025-blowngo-img1.webp"
 category: "game jam"
 play-url: https://busta.itch.io/alchemist-demake
 page-url: https://globalgamejam.org/games/2025/blowngo-1

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ page.desc | default: "Page moved" | escape }}</title>
+    <link rel="canonical" href="{{ page.redirect | escape }}">
+    {% if page.og_image %}
+    <meta property="og:title" content="{{ page.desc | escape }}">
+    <meta property="og:image" content="{{ page.og_image | absolute_url | escape }}">
+    <meta property="og:description" content="{{ page.desc | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="627">
+    <meta property="og:type" content="website">
+    {% endif %}
+    <script>
+        const destination = {{ page.redirect | jsonify }};
+        location.replace(destination{% if page.preserve_url_parts %} + location.search + location.hash{% endif %});
+    </script>
+    <meta http-equiv="refresh" content="0; url={{ page.redirect | escape }}">
+</head>
+<body>
+    <p>{{ page.fallback_text | default: "This page has moved." | escape }}
+        <a href="{{ page.redirect | escape }}">{{ page.link_text | default: page.redirect | escape }}</a>
+    </p>
+</body>
+</html>

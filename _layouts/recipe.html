@@ -2,14 +2,12 @@
 layout: default
 ---
 
-{% assign recipe = site.recipes | where: 'title', page.title | first %}
-
 </br>
 <div class="uk-card uk-card-body uk-card-default">
-    <h1>{{ recipe.title }}</h1>
-    <img data-src="{{ recipe.img-url }}" uk-img />
+    <h1>{{ page.title }}</h1>
+    <img data-src="{{ page.img-url }}" uk-img />
 
-    {% for description in recipe.description %}
+    {% for description in page.description %}
     <p>{{description}}</p>
     {% endfor %}
 </div>
@@ -17,7 +15,7 @@ layout: default
 
 <div class="uk-card uk-card-body uk-card-default">
     <h2>
-        {% case recipe.language %}
+        {% case page.language %}
         {% when "br" %}
         Equipamento
         {% when "en" %}
@@ -27,7 +25,7 @@ layout: default
         {% endcase %}
     </h2>
     <ul>
-        {% for tool in recipe.tools %}
+        {% for tool in page.tools %}
         <li> {{ tool }} </li>
         {% endfor %}
     </ul>
@@ -36,7 +34,7 @@ layout: default
 
 <div class="uk-card uk-card-body uk-card-default">
     <h2>
-        {% case recipe.language %}
+        {% case page.language %}
         {% when "br" %}
         Ingredientes
         {% when "en" %}
@@ -46,7 +44,7 @@ layout: default
         {% endcase %}
     </h2>
     <ul>
-        {% for ingredient in recipe.ingredients %}
+        {% for ingredient in page.ingredients %}
             {% assign key = ingredient[0] | downcase %}
             {% if key == "section" %}
                 <h3>{{ ingredient[1] }}</h3>

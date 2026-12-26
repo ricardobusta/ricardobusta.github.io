@@ -1,7 +1,9 @@
 ---
 title: "Lunar Tide"
 event: "Global Game Jam"
-date: "22 Jan 2017"
+date: "2017-01-22"
+image_primary: "/assets/projects/2017-lunar-tide-img0.webp"
+image_secondary: "/assets/projects/2017-lunar-tide-img1.webp"
 category: "game jam featured"
 
 # Urls

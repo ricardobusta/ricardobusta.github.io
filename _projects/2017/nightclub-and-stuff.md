@@ -1,7 +1,9 @@
 ---
 title: "Nightclub and Stuff"
 event: "Ludum Dare 39"
-date: "30 Jul 2017"
+date: "2017-07-30"
+image_primary: "/assets/projects/2017-nightclub-and-stuff-img0.webp"
+image_secondary: "/assets/projects/2017-nightclub-and-stuff-img1.webp"
 src-url: https://github.com/ricardobusta/ludumdare39
 page-url: https://ldjam.com/events/ludum-dare/39/bom-dia-e-tal-the-game
 play-url: https://busta.itch.io/nightclub-and-stuff

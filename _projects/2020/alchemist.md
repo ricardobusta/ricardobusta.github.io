@@ -1,7 +1,9 @@
 ---
 title: "The night of the Alchemist"
 event: "Webgames Jam 22"
-date: "29 Aug 2020"
+date: "2020-08-29"
+image_primary: "/assets/projects/2020-alchemist-img0.webp"
+image_secondary: "/assets/projects/2020-alchemist-img1.webp"
 category: "game jam featured"
 page-url: https://webgamesjams.github.io/
 play-url: https://busta.dev/webgamesjam21/play/

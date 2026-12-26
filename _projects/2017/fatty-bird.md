@@ -2,6 +2,8 @@
 title: "Fatty Bird in the Evil Aspargus Land"
 event: "Ludum Dare 40 Compo"
 date: "2017-12-03"
+image_primary: "/assets/projects/2017-fatty-bird-img0.webp"
+image_secondary: "/assets/projects/2017-fatty-bird-img1.webp"
 category: "game jam"
 
 # Urls
